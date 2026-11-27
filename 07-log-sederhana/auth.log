@@ -1,0 +1,62 @@
+2026-11-24T20:55:36.000000+07:00 host CRON[2000]: (root) CMD (/usr/local/bin/report.sh)
+2026-11-24T20:59:33.000000+07:00 host sshd[2024]: Accepted password for backup from 10.0.0.18 port 58116 ssh2
+2026-11-24T20:59:35.000000+07:00 host systemd-logind[2024]: New session c23 of user backup.
+2026-11-24T21:01:03.000000+07:00 host systemd-logind[2028]: Session c15 logged out. Waiting for processes to exit.
+2026-11-24T21:02:30.000000+07:00 host sshd[2072]: Accepted password for backup from 10.0.0.25 port 53576 ssh2
+2026-11-24T21:02:32.000000+07:00 host systemd-logind[2072]: New session c24 of user backup.
+2026-11-24T21:03:41.000000+07:00 host CRON[2008]: (root) CMD (/usr/local/bin/report.sh)
+2026-11-24T21:04:00.000000+07:00 host systemd-logind[2081]: Session c24 logged out. Waiting for processes to exit.
+2026-11-24T21:09:27.000000+07:00 host sshd[2011]: Accepted password for operator from 10.0.0.25 port 47496 ssh2
+2026-11-24T21:09:29.000000+07:00 host systemd-logind[2011]: New session c21 of user operator.
+2026-11-24T21:10:57.000000+07:00 host systemd-logind[2012]: Session c2 logged out. Waiting for processes to exit.
+2026-11-24T21:20:59.000000+07:00 host sshd[2038]: Accepted password for operator from 10.0.0.18 port 58233 ssh2
+2026-11-24T21:21:01.000000+07:00 host systemd-logind[2038]: New session c12 of user operator.
+2026-11-24T21:22:00.000000+07:00 host CRON[2013]: (root) CMD (/usr/local/bin/report.sh)
+2026-11-24T21:22:29.000000+07:00 host systemd-logind[2043]: Session c8 logged out. Waiting for processes to exit.
+2026-11-24T21:35:00.000000+07:00 host sshd[2104]: Accepted password for backup from 10.0.0.25 port 57967 ssh2
+2026-11-24T21:35:02.000000+07:00 host systemd-logind[2104]: New session c26 of user backup.
+2026-11-24T21:36:30.000000+07:00 host systemd-logind[2113]: Session c23 logged out. Waiting for processes to exit.
+2026-11-24T21:40:45.000000+07:00 host CRON[2091]: (root) CMD (/usr/local/bin/report.sh)
+2026-11-24T21:43:27.000000+07:00 host sshd[2147]: Accepted password for operator from 10.0.0.18 port 58677 ssh2
+2026-11-24T21:43:29.000000+07:00 host systemd-logind[2147]: New session c13 of user operator.
+2026-11-24T21:44:57.000000+07:00 host systemd-logind[2156]: Session c27 logged out. Waiting for processes to exit.
+2026-11-24T21:49:59.000000+07:00 host sshd[2054]: Accepted password for monitor from 10.0.0.25 port 46220 ssh2
+2026-11-24T21:50:01.000000+07:00 host systemd-logind[2054]: New session c19 of user monitor.
+2026-11-24T21:51:29.000000+07:00 host systemd-logind[2062]: Session c33 logged out. Waiting for processes to exit.
+2026-11-24T21:59:42.000000+07:00 host sshd[2089]: Accepted password for operator from 10.0.0.12 port 52886 ssh2
+2026-11-24T21:59:44.000000+07:00 host systemd-logind[2089]: New session c32 of user operator.
+2026-11-24T22:01:12.000000+07:00 host systemd-logind[2090]: Session c31 logged out. Waiting for processes to exit.
+2026-11-24T22:13:26.000000+07:00 host sshd[2172]: Accepted password for deploy from 10.0.0.12 port 50850 ssh2
+2026-11-24T22:13:28.000000+07:00 host systemd-logind[2172]: New session c39 of user deploy.
+2026-11-24T22:14:56.000000+07:00 host systemd-logind[2173]: Session c15 logged out. Waiting for processes to exit.
+2026-11-24T22:23:58.000000+07:00 host sshd[2126]: Accepted password for deploy from 10.0.0.25 port 40187 ssh2
+2026-11-24T22:24:00.000000+07:00 host systemd-logind[2126]: New session c33 of user deploy.
+2026-11-24T22:25:28.000000+07:00 host systemd-logind[2129]: Session c34 logged out. Waiting for processes to exit.
+2026-11-24T23:57:00.000000+07:00 host sshd[2176]: Failed password for invalid user root from 198.51.100.23 port 46730 ssh2
+2026-11-24T23:57:05.000000+07:00 host sshd[2177]: Failed password for invalid user root from 198.51.100.23 port 31093 ssh2
+2026-11-24T23:57:08.000000+07:00 host sshd[2185]: Failed password for invalid user test from 198.51.100.23 port 46355 ssh2
+2026-11-24T23:57:15.000000+07:00 host sshd[2190]: Failed password for invalid user ubnt from 198.51.100.23 port 42098 ssh2
+2026-11-24T23:57:32.000000+07:00 host sshd[2196]: Failed password for invalid user root from 198.51.100.23 port 40975 ssh2
+2026-11-24T23:57:40.000000+07:00 host sshd[2199]: Failed password for invalid user ubnt from 198.51.100.23 port 41019 ssh2
+2026-11-24T23:57:48.000000+07:00 host sshd[2204]: Failed password for invalid user oracle from 198.51.100.23 port 51102 ssh2
+2026-11-24T23:57:48.000000+07:00 host sshd[2234]: Failed password for invalid user admin from 198.51.100.23 port 59207 ssh2
+2026-11-24T23:58:04.000000+07:00 host sshd[2260]: Failed password for invalid user test from 198.51.100.23 port 38236 ssh2
+2026-11-24T23:58:08.000000+07:00 host sshd[2264]: Failed password for invalid user test from 198.51.100.23 port 34635 ssh2
+2026-11-24T23:58:10.000000+07:00 host sshd[2230]: Failed password for invalid user ubnt from 198.51.100.23 port 58288 ssh2
+2026-11-24T23:58:12.000000+07:00 host sshd[2221]: Failed password for invalid user root from 198.51.100.23 port 46610 ssh2
+2026-11-24T23:58:17.000000+07:00 host sshd[2212]: Failed password for invalid user root from 198.51.100.23 port 31548 ssh2
+2026-11-24T23:58:17.000000+07:00 host sshd[2231]: Failed password for invalid user root from 198.51.100.23 port 56038 ssh2
+2026-11-24T23:58:20.000000+07:00 host sshd[2217]: Failed password for invalid user test from 198.51.100.23 port 57585 ssh2
+2026-11-24T23:59:10.000000+07:00 host sshd[2243]: Failed password for invalid user ubnt from 198.51.100.23 port 44457 ssh2
+2026-11-24T23:59:30.000000+07:00 host sshd[2253]: Failed password for invalid user ubnt from 198.51.100.23 port 51053 ssh2
+2026-11-24T23:59:34.000000+07:00 host sshd[2252]: Failed password for invalid user admin from 198.51.100.23 port 64334 ssh2
+2026-11-25T00:01:00.000000+07:00 host sshd[2266]: error: maximum authentication attempts exceeded for invalid user admin from 198.51.100.23 port 48122 ssh2 [preauth]
+2026-11-25T03:17:08.000000+07:00 host sshd[2271]: Accepted publickey for auditor from 203.0.113.77 port 51123 ssh2: ED25519 SHA256:8Q1xRk0mZ2pX4vT9
+2026-11-25T03:17:09.000000+07:00 host sshd[2276]: pam_unix(sshd:session): session opened for user auditor(uid=1002) by (uid=0)
+2026-11-25T03:17:12.000000+07:00 host systemd-logind[2286]: New session 87 of user auditor.
+2026-11-25T03:17:49.000000+07:00 host sudo[2291]:   auditor : TTY=pts/1 ; PWD=/home/auditor ; USER=root ; COMMAND=/bin/bash -c echo bGFwb3Jhbl9oYXJpYW5fc2VsZXNhaQ== | base64 -d > /tmp/laporan.txt
+2026-11-25T03:18:06.000000+07:00 host sudo[2294]:   auditor : TTY=pts/1 ; PWD=/home/auditor ; USER=root ; COMMAND=/usr/bin/printf SIJA{palsu_jangan_dikumpulkan} > /home/auditor/catatan.txt
+2026-11-25T03:19:21.000000+07:00 host sudo[2295]:   auditor : TTY=pts/1 ; PWD=/home/auditor ; USER=root ; COMMAND=/bin/bash -c echo U0lKQXtsb2dfdGlkYWtfcGVybmFoX2JvaG9uZ30= | base64 -d > /tmp/.n
+2026-11-25T03:20:10.000000+07:00 host sudo[2304]:   auditor : TTY=pts/1 ; PWD=/tmp ; USER=root ; COMMAND=/usr/bin/rm -f /home/auditor/catatan.txt
+2026-11-25T03:21:08.000000+07:00 host sshd[2304]: pam_unix(sshd:session): session closed for user auditor
+2026-11-25T03:21:09.000000+07:00 host systemd-logind[2309]: Session 87 logged out. Waiting for processes to exit.
